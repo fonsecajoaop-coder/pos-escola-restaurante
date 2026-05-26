@@ -4,6 +4,14 @@ Aplicação web local para treinar fluxos de POS de restauração com formandos.
 
 ## Arrancar
 
+Online:
+
+```text
+https://fonsecajoaop-coder.github.io/pos-escola-restaurante/
+```
+
+Local:
+
 ```bash
 node server.mjs
 ```
